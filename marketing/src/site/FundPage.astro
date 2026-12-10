@@ -40,6 +40,7 @@ const L = isPt
       fundNav: 'Secções do fundo',
       legalNav: 'Links legais',
       farmCaption: 'Instalações NaturaFish, estuário do Alvor e Arade — Algarve.',
+      newTab: '(abre num novo separador)',
       canyonAlt: '',
       back: 'Voltar ao Hub',
       videoPlay: 'Reproduzir vídeo de fundo',
@@ -54,6 +55,7 @@ const L = isPt
       fundNav: 'Fund sections',
       legalNav: 'Legal links',
       farmCaption: 'NaturaFish facilities, Alvor and Arade estuaries — Algarve.',
+      newTab: '(opens in a new tab)',
       canyonAlt: '',
       back: 'Back to the Hub',
       videoPlay: 'Play background video',
@@ -268,7 +270,16 @@ const allocSegments = fund.verticals.items.map((v, i) => {
             <h2 id="portfolio-title" class="display display-inverse reveal">{fund.portfolio.title}</h2>
             <div class="pf-body reveal">
               <p class="anchor-tag">{fund.portfolio.anchorTag}</p>
-              <h3 class="anchor-name">{fund.portfolio.anchorTitle}</h3>
+              <h3 class="anchor-name">
+                {fund.portfolio.anchorUrl ? (
+                  <a href={fund.portfolio.anchorUrl} rel="noopener" target="_blank">
+                    {fund.portfolio.anchorTitle}<span class="anchor-ext" aria-hidden="true">↗</span>
+                    <span class="sr-only">{L.newTab}</span>
+                  </a>
+                ) : (
+                  fund.portfolio.anchorTitle
+                )}
+              </h3>
               <p class="anchor-copy">{fund.portfolio.copy}</p>
               <div class="farm-cards">
                 {fund.portfolio.farms.map((f) => (
@@ -1190,6 +1201,23 @@ const allocSegments = fund.verticals.items.map((v, i) => {
     font-weight: 600;
     margin-top: 0.5rem;
     color: #fff;
+  }
+  .anchor-name a {
+    text-decoration: underline;
+    text-decoration-color: rgba(111, 165, 220, 0.55);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    transition: text-decoration-color 0.2s ease;
+  }
+  .anchor-name a:hover,
+  .anchor-name a:focus-visible {
+    text-decoration-color: currentColor;
+  }
+  .anchor-ext {
+    font-size: 0.55em;
+    margin-left: 0.3em;
+    vertical-align: 0.6em;
+    color: var(--pale);
   }
   .anchor-copy {
     margin-top: 1rem;

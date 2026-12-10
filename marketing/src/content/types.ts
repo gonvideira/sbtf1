@@ -113,6 +113,8 @@ export interface PortfolioContent {
   sectionLabel: string
   title: string
   anchorTitle: string
+  /** Anchor company's own website; when set, the anchor title links to it. */
+  anchorUrl?: string
   anchorTag: string
   copy: string
   farms: { name: string; specs: string }[]

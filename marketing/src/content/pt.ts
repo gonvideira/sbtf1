@@ -284,6 +284,7 @@ export const pt: SiteContent = {
         sectionLabel: 'Portfólio',
         title: 'Portfólio em construção',
         anchorTitle: 'NaturaFish',
+        anchorUrl: 'https://naturafish.com/',
         anchorTag: 'Activo âncora · Primeiro investimento do fundo',
         copy: 'NaturaFish é a plataforma âncora do Vertical 1. Opera duas quintas de aquacultura em estuário no Algarve com infraestrutura integrada de produção e processamento. Capacidade combinada de ~1.200 toneladas/ano. Investimento: €16,1M.',
         farms: [
@@ -291,7 +292,7 @@ export const pt: SiteContent = {
           { name: 'Arade', specs: '21 ha · 22 tanques · ~650 t/ano' },
         ],
         pipelineNote:
-          'O fundo está a avaliar 2 aquisições adicionais no Vertical 1 e 2 alvos no Vertical 2 (incluindo consolidação de conserveiras e plataforma B2C). Detalhes disponíveis no CIM para investidores qualificados.',
+          'O fundo está actualmente a avaliar dois potenciais alvos de aquisição no Vertical 1 e no Vertical 2, incluindo a consolidação de conserveiras e uma plataforma B2C. Detalhes disponíveis no CIM para investidores qualificados.',
         imageAlt:
           'Fotografia aérea das quintas de aquacultura da NaturaFish no estuário algarvio: tanques geométricos de água entre diques de terra dourada.',
       },
