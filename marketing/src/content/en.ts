@@ -285,6 +285,7 @@ export const en: SiteContent = {
         sectionLabel: 'Portfolio',
         title: 'Portfolio under construction',
         anchorTitle: 'NaturaFish',
+        anchorUrl: 'https://naturafish.com/',
         anchorTag: "Anchor asset · The fund's first investment",
         copy: 'NaturaFish is the anchor platform of Vertical 1. It operates two estuary aquaculture farms in the Algarve with integrated production and processing infrastructure. Combined capacity of ~1,200 tonnes/year. Investment: €16.1M.',
         farms: [
@@ -292,7 +293,7 @@ export const en: SiteContent = {
           { name: 'Arade', specs: '21 ha · 22 ponds · ~650 t/year' },
         ],
         pipelineNote:
-          'The fund is evaluating 2 additional acquisitions in Vertical 1 and 2 targets in Vertical 2 (including cannery consolidation and a B2C platform). Details available in the CIM for qualified investors.',
+          'The fund is currently evaluating two potential acquisition targets across Vertical 1 and Vertical 2, including cannery consolidation and a B2C platform. Details available in the CIM for qualified investors.',
         imageAlt:
           "Aerial photograph of NaturaFish's aquaculture farms in the Algarve estuary: geometric water ponds framed by golden earth embankments.",
       },
